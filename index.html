@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>איתי מבשלת: אוכל ביתי | איתי מליס</title>
   <meta name="description" content="איתי מבשלת: אוכל ביתי של איתי מליס. קציצות, ממולאים, עוף ברוטב, פיצה ביתית ועוד. מבושל בבית, לאט, בלי קיצורי דרך.">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#191611">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="canonical" href="https://darblex.github.io/itai-homefood/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
@@ -18,13 +20,19 @@
   <meta property="og:image" content="https://darblex.github.io/itai-homefood/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="איתי מבשלת, אוכל ביתי: סיר עלי כרוב ממולאים, קציצות ופיצה ביתית">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="איתי מבשלת: אוכל ביתי">
+  <meta name="twitter:description" content="אוכל של בית, מהסיר של איתי.">
+  <meta name="twitter:image" content="https://darblex.github.io/itai-homefood/assets/og.png">
   <link rel="preload" as="image" href="assets/video/poster-cabbage.jpg" fetchpriority="high">
   <link rel="preload" as="font" href="assets/fonts/suez-one-hebrew.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/frank-ruhl-libre-hebrew.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <noscript><style>.menu-bar { display: none; }</style></noscript>
 </head>
-<body>
+<body data-impeccable-ignore="cream-palette">
   <a class="skip-link" href="#main">דלג לתוכן</a>
 
   <header class="site-head" data-header>
@@ -37,36 +45,40 @@
         </span>
       </a>
       <nav class="nav" aria-label="ניווט ראשי">
-        <a href="#menu">המנות</a>
-        <a href="#pots">מהסיר</a>
-        <a href="#about">איתי</a>
-        <a href="#faq">שאלות</a>
+        <a href="#menu" data-navlink>המנות</a>
+        <a href="#pots" data-navlink>מהסיר</a>
+        <a href="#about" data-navlink>איתי</a>
+        <a href="#faq" data-navlink>שאלות</a>
       </nav>
     </div>
+    <span class="scroll-progress" data-progress aria-hidden="true"></span>
   </header>
 
-  <main id="main">
+  <main id="main" data-impeccable-ignore="cramped-padding tight-leading">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="hero-chips">
+          <p class="hero-chips hero-anim">
             <span class="chip">מבושל בבית</span>
             <span class="chip">בישול איטי</span>
           </p>
-          <h1 class="hero-title" id="hero-title">
+          <h1 class="hero-title hero-anim" id="hero-title">
             <span>אוכל של בית,</span>
             <span>מהסיר של איתי.</span>
           </h1>
-          <p class="hero-lead">קציצות, ממולאים, עוף ברוטב ופיצה מהתנור. מבושל לאט, נאכל בשקט.</p>
-          <div class="hero-actions">
+          <p class="hero-lead hero-anim">קציצות, ממולאים, עוף ברוטב ופיצה מהתנור. מבושל לאט, נאכל בשקט.</p>
+          <div class="hero-actions hero-anim">
             <a class="btn btn-tomato btn-lg" href="#menu">לראות מה יוצא מהסיר</a>
-            <a class="btn btn-ghost-light btn-lg" href="#pots">ככה זה נראה בלייב</a>
+            <a class="hero-link" href="#pots">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.3 8.7v6.6l5.2-3.3z" fill="currentColor"/></svg>
+              ככה זה נראה בלייב
+            </a>
           </div>
         </div>
 
-        <div class="hero-media">
+        <div class="hero-media hero-anim" data-hero-media>
           <figure class="hero-video">
-            <video data-video poster="assets/video/poster-cabbage.jpg" muted loop playsinline preload="metadata" aria-label="סיר של עלי כרוב ממולאים ברוטב עגבניות, מבעבע על אש נמוכה">
+            <video data-video poster="assets/video/poster-cabbage.jpg" width="540" height="960" muted loop playsinline preload="none" aria-label="סיר של עלי כרוב ממולאים ברוטב עגבניות, מבעבע על אש נמוכה">
               <source src="assets/video/cabbage.mp4" type="video/mp4">
             </video>
             <figcaption class="hero-video-cap">
@@ -79,13 +91,13 @@
           </figure>
           <figure class="hero-snap snap-a">
             <picture>
-              <source srcset="assets/img/meatballs.webp" type="image/webp">
+              <source srcset="assets/img/meatballs-480.webp 480w, assets/img/meatballs.webp 900w" sizes="144px" type="image/webp">
               <img src="assets/img/meatballs.jpg" width="900" height="1600" alt="קציצות ברוטב עגבניות עם חומוס בסיר">
             </picture>
           </figure>
           <figure class="hero-snap snap-b">
             <picture>
-              <source srcset="assets/img/pizza.webp" type="image/webp">
+              <source srcset="assets/img/pizza-480.webp 480w, assets/img/pizza.webp 738w" sizes="120px" type="image/webp">
               <img src="assets/img/pizza.jpg" width="738" height="1333" alt="פיצה ביתית עם עגבניות שרי ופטריות">
             </picture>
           </figure>
@@ -114,168 +126,231 @@
       <div class="wrap">
         <div class="sec-head reveal">
           <h2 class="sec-title" id="menu-title">מה יוצא מהסיר</h2>
-          <p class="sec-lead">התפריט משתנה לפי היום והחשק. אלה הדברים שאיתי אוהבת לבשל. ליחצו על תמונה כדי לראות אותה גדולה.</p>
+          <p class="sec-lead">התפריט משתנה לפי היום והחשק. אלה הדברים שאיתי אוהבת לבשל. לחצו על תמונה כדי לראות אותה גדולה.</p>
         </div>
 
-        <div class="menu-grid">
-          <figure class="dish reveal">
+        <div class="menu-bar reveal">
+          <div class="menu-filter" role="group" aria-label="סינון המנות">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">הכל</button>
+          <button class="filter-btn" type="button" data-filter="meat" aria-pressed="false">בשר <span class="filter-count" aria-hidden="true">4</span></button>
+          <button class="filter-btn" type="button" data-filter="chicken" aria-pressed="false">עוף <span class="filter-count" aria-hidden="true">2</span></button>
+          <button class="filter-btn" type="button" data-filter="veg" aria-pressed="false">צמחוני <span class="filter-count" aria-hidden="true">2</span></button>
+          <button class="filter-btn" type="button" data-filter="oven" aria-pressed="false">מהתנור <span class="filter-count" aria-hidden="true">2</span></button>
+          <button class="filter-btn" type="button" data-filter="dough" aria-pressed="false">בצקים <span class="filter-count" aria-hidden="true">1</span></button>
+          </div>
+          <p class="filter-status" role="status" aria-live="polite" data-filter-status></p>
+        </div>
+
+        <div class="menu-grid" data-menu-grid>
+          <figure class="dish reveal" data-tags="meat" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/meatballs.jpg" data-title="קציצות ברוטב עגבניות" data-desc="קציצות רכות שמתבשלות ברוטב עגבניות עם חומוס ושום, עד שכל ביס נספג.">
               <span class="dish-img ar-45">
                 <picture>
-                  <source srcset="assets/img/meatballs.webp" type="image/webp">
-                  <img src="assets/img/meatballs.jpg" width="900" height="1600" loading="lazy" alt="קציצות בשר ברוטב עגבניות עם גרגירי חומוס בסיר לבן">
+                  <source srcset="assets/img/meatballs-480.webp 480w, assets/img/meatballs-720.webp 720w, assets/img/meatballs.webp 900w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/meatballs.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="קציצות בשר ברוטב עגבניות עם גרגירי חומוס בסיר לבן">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">קציצות ברוטב עגבניות</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">01</span>
+                <h3 class="dish-name">קציצות ברוטב עגבניות</h3>
+              </div>
               <p class="dish-desc">קציצות רכות שמתבשלות ברוטב עגבניות עם חומוס ושום, עד שכל ביס נספג.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="oven" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/pizza.jpg" data-title="פיצה ביתית" data-desc="בצק דק, רוטב עגבניות וגבינה נמסה, עם עגבניות שרי ופטריות מהתנור.">
               <span class="dish-img ar-45">
                 <picture>
-                  <source srcset="assets/img/pizza.webp" type="image/webp">
-                  <img src="assets/img/pizza.jpg" width="738" height="1333" loading="lazy" alt="פיצה ביתית עגולה עם גבינה נמסה, עגבניות שרי ופטריות">
+                  <source srcset="assets/img/pizza-480.webp 480w, assets/img/pizza-720.webp 720w, assets/img/pizza.webp 738w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/pizza.jpg" width="738" height="1333" loading="lazy" decoding="async" alt="פיצה ביתית עגולה עם גבינה נמסה, עגבניות שרי ופטריות">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">פיצה ביתית</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">02</span>
+                <h3 class="dish-name">פיצה ביתית</h3>
+              </div>
               <p class="dish-desc">בצק דק, רוטב עגבניות וגבינה נמסה, עם עגבניות שרי ופטריות מהתנור.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="veg" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/fettuccine.jpg" data-title="פטוצ'יני שמנת ופטריות" data-desc="פטוצ'יני רך ברוטב שמנת עשיר עם פטריות מוקפצות ועשבי תיבול, ישר מהמחבת.">
               <span class="dish-img ar-45">
                 <picture>
-                  <source srcset="assets/img/fettuccine.webp" type="image/webp">
-                  <img src="assets/img/fettuccine.jpg" width="900" height="1600" loading="lazy" alt="פטוצ'יני ברוטב שמנת ופטריות במחבת שחורה עם מרית עץ">
+                  <source srcset="assets/img/fettuccine-480.webp 480w, assets/img/fettuccine-720.webp 720w, assets/img/fettuccine.webp 900w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/fettuccine.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="פטוצ'יני ברוטב שמנת ופטריות במחבת שחורה עם מרית עץ">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">פטוצ'יני שמנת ופטריות</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">03</span>
+                <h3 class="dish-name">פטוצ'יני שמנת ופטריות</h3>
+              </div>
               <p class="dish-desc">פטוצ'יני רך ברוטב שמנת עשיר עם פטריות מוקפצות ועשבי תיבול, ישר מהמחבת.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="chicken" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/rolls.jpg" data-title="עוף ברוטב אדום" data-desc="חתיכות עוף שמתבשלות לאט ברוטב עגבניות ופלפלים, עד שהרוטב נדבק לבשר.">
               <span class="dish-img ar-11">
                 <picture>
-                  <source srcset="assets/img/rolls.webp" type="image/webp">
-                  <img src="assets/img/rolls.jpg" width="900" height="1600" loading="lazy" alt="חתיכות עוף מבושלות ברוטב אדום סמיך במחבת שחורה">
+                  <source srcset="assets/img/rolls-480.webp 480w, assets/img/rolls-720.webp 720w, assets/img/rolls.webp 900w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/rolls.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="חתיכות עוף מבושלות ברוטב אדום סמיך במחבת שחורה">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">עוף ברוטב אדום</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">04</span>
+                <h3 class="dish-name">עוף ברוטב אדום</h3>
+              </div>
               <p class="dish-desc">חתיכות עוף שמתבשלות לאט ברוטב עגבניות ופלפלים, עד שהרוטב נדבק לבשר.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="chicken" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/chicken.jpg" data-title="חזה עוף בגריל" data-desc="חזה עוף מתובל בגריל, לצד אורז עשבי תיבול וברוקולי ירוק.">
               <span class="dish-img ar-45">
                 <picture>
-                  <source srcset="assets/img/chicken.webp" type="image/webp">
-                  <img src="assets/img/chicken.jpg" width="900" height="1530" loading="lazy" alt="חזה עוף בגריל פרוס על צלחת עם אורז עשבי תיבול וברוקולי">
+                  <source srcset="assets/img/chicken-480.webp 480w, assets/img/chicken-720.webp 720w, assets/img/chicken.webp 900w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/chicken.jpg" width="900" height="1530" loading="lazy" decoding="async" alt="חזה עוף בגריל פרוס על צלחת עם אורז עשבי תיבול וברוקולי">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">חזה עוף בגריל</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">05</span>
+                <h3 class="dish-name">חזה עוף בגריל</h3>
+              </div>
               <p class="dish-desc">חזה עוף מתובל בגריל, לצד אורז עשבי תיבול וברוקולי ירוק.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="veg" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/pot_red.jpg" data-title="פלפלים אדומים ברוטב" data-desc="פלפלים שלמים שמתבשלים ברוטב עגבניות עם עשבי תיבול, בסיר שמבעבע על הכיריים.">
               <span class="dish-img ar-1610">
                 <picture>
-                  <source srcset="assets/img/pot_red.webp" type="image/webp">
-                  <img src="assets/img/pot_red.jpg" width="738" height="438" loading="lazy" alt="סיר עם פלפלים אדומים שלמים ברוטב עגבניות מבעבע">
+                  <source srcset="assets/img/pot_red-480.webp 480w, assets/img/pot_red-720.webp 720w, assets/img/pot_red.webp 738w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/pot_red.jpg" width="738" height="438" loading="lazy" decoding="async" alt="סיר עם פלפלים אדומים שלמים ברוטב עגבניות מבעבע">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">פלפלים אדומים ברוטב</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">06</span>
+                <h3 class="dish-name">פלפלים אדומים ברוטב</h3>
+              </div>
               <p class="dish-desc">פלפלים שלמים שמתבשלים ברוטב עגבניות עם עשבי תיבול, בסיר שמבעבע על הכיריים.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="meat" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/stuffed_pepper.jpg" data-title="פלפל אדום ממולא" data-desc="פלפל אדום שלם במילוי בשר, אורז ועשבי תיבול, לצד אורז ותוספות.">
               <span class="dish-img ar-34">
                 <picture>
-                  <source srcset="assets/img/stuffed_pepper.webp" type="image/webp">
-                  <img src="assets/img/stuffed_pepper.jpg" width="900" height="1200" loading="lazy" alt="פלפל אדום ממולא חתוך על צלחת עם אורז ותוספות">
+                  <source srcset="assets/img/stuffed_pepper-480.webp 480w, assets/img/stuffed_pepper-720.webp 720w, assets/img/stuffed_pepper.webp 900w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/stuffed_pepper.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="פלפל אדום ממולא חתוך על צלחת עם אורז ותוספות">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">פלפל אדום ממולא</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">07</span>
+                <h3 class="dish-name">פלפל אדום ממולא</h3>
+              </div>
               <p class="dish-desc">פלפל אדום שלם במילוי בשר, אורז ועשבי תיבול, לצד אורז ותוספות.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="meat oven" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/buns.jpg" data-title="לחמניות שומשום בבשר" data-desc="לחמניות ביתיות עם שומשום, ממולאות בבשר מתובל. מגש שלם ישר מהתנור.">
               <span class="dish-img ar-34">
                 <picture>
-                  <source srcset="assets/img/buns.webp" type="image/webp">
-                  <img src="assets/img/buns.jpg" width="738" height="984" loading="lazy" alt="לחמניית שומשום חתוכה עם מילוי בשר, וברקע מגש לחמניות אפויות">
+                  <source srcset="assets/img/buns-480.webp 480w, assets/img/buns-720.webp 720w, assets/img/buns.webp 738w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/buns.jpg" width="738" height="984" loading="lazy" decoding="async" alt="לחמניית שומשום חתוכה עם מילוי בשר, וברקע מגש לחמניות אפויות">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">לחמניות שומשום בבשר</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">08</span>
+                <h3 class="dish-name">לחמניות שומשום בבשר</h3>
+              </div>
               <p class="dish-desc">לחמניות ביתיות עם שומשום, ממולאות בבשר מתובל. מגש שלם ישר מהתנור.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="meat" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/steak.jpg" data-title="סטייק בקר" data-desc="פרוסות סטייק בקר עם תפוחי אדמה מבושלים וברוקולי. ארוחה פשוטה ומדויקת.">
               <span class="dish-img ar-34">
                 <picture>
-                  <source srcset="assets/img/steak.webp" type="image/webp">
-                  <img src="assets/img/steak.jpg" width="900" height="1600" loading="lazy" alt="צלחת עם פרוסות סטייק בקר, תפוחי אדמה וברוקולי">
+                  <source srcset="assets/img/steak-480.webp 480w, assets/img/steak-720.webp 720w, assets/img/steak.webp 900w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/steak.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="צלחת עם פרוסות סטייק בקר, תפוחי אדמה וברוקולי">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">סטייק בקר</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">09</span>
+                <h3 class="dish-name">סטייק בקר</h3>
+              </div>
               <p class="dish-desc">פרוסות סטייק בקר עם תפוחי אדמה מבושלים וברוקולי. ארוחה פשוטה ומדויקת.</p>
             </figcaption>
           </figure>
-
-          <figure class="dish reveal">
+          <figure class="dish reveal" data-tags="dough" data-dish>
             <button class="dish-btn" type="button" data-full="assets/img/dumplings_b.jpg" data-title="כיסוני בצק ממולאים" data-desc="כיסונים ביתיים מאודים עם פלפל שחור גס, בגודל של ביס, עם טבילה ברוטב אם בא.">
               <span class="dish-img ar-45">
                 <picture>
-                  <source srcset="assets/img/dumplings_b.webp" type="image/webp">
-                  <img src="assets/img/dumplings_b.jpg" width="900" height="1600" loading="lazy" alt="צלחת לבנה עם כיסוני בצק מאודים ומקומטים עם פלפל שחור">
+                  <source srcset="assets/img/dumplings_b-480.webp 480w, assets/img/dumplings_b-720.webp 720w, assets/img/dumplings_b.webp 900w" sizes="(max-width: 620px) 92vw, (max-width: 1060px) 46vw, 360px" type="image/webp">
+                  <img src="assets/img/dumplings_b.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="צלחת לבנה עם כיסוני בצק מאודים ומקומטים עם פלפל שחור">
                 </picture>
+                <span class="dish-zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
               </span>
             </button>
             <figcaption>
-              <h3 class="dish-name">כיסוני בצק ממולאים</h3>
+              <div class="dish-head">
+                <span class="dish-num" aria-hidden="true">10</span>
+                <h3 class="dish-name">כיסוני בצק ממולאים</h3>
+              </div>
               <p class="dish-desc">כיסונים ביתיים מאודים עם פלפל שחור גס, בגודל של ביס, עם טבילה ברוטב אם בא.</p>
             </figcaption>
           </figure>
 
-          <figure class="dish dish-cta reveal">
+          <figure class="dish dish-extra reveal" data-extra>
             <div class="cta-tile">
               <p class="cta-tile-title">הסוד הוא בסבלנות</p>
               <p class="cta-tile-text">סירים גדולים, אש נמוכה, והרבה זמן. הכול לפי עין ולפי טעם, בלי קיצורי דרך.</p>
             </div>
           </figure>
 
-          <figure class="dish dish-note reveal">
+          <figure class="dish dish-extra reveal" data-extra>
             <div class="note-tile">
               <p class="note-tile-text">אוכל טוב לא צריך להיות מתוחכם. הוא צריך להיות של בית.</p>
               <p class="note-tile-sign">איתי מבשלת</p>
@@ -294,7 +369,7 @@
 
         <div class="pots-grid">
           <figure class="pot-card reveal">
-            <video data-video poster="assets/video/poster-feast.jpg" muted loop playsinline preload="metadata" aria-label="ארוחה שלמה: אורז, עוף מהתנור, קציצות וסיר תבשיל על השולחן">
+            <video data-video poster="assets/video/poster-feast.jpg" width="480" height="848" muted loop playsinline preload="none" aria-label="ארוחה שלמה: אורז, עוף מהתנור, קציצות וסיר תבשיל על השולחן">
               <source src="assets/video/feast.mp4" type="video/mp4">
             </video>
             <button class="video-toggle pot-toggle" type="button" data-video-toggle aria-label="עצור סרטון">
@@ -308,7 +383,7 @@
           </figure>
 
           <figure class="pot-card reveal">
-            <video data-video poster="assets/video/poster-cabbage.jpg" muted loop playsinline preload="metadata" aria-label="סיר של עלי כרוב ממולאים ברוטב עגבניות מבעבע">
+            <video data-video poster="assets/video/poster-cabbage.jpg" width="540" height="960" muted loop playsinline preload="none" aria-label="סיר של עלי כרוב ממולאים ברוטב עגבניות מבעבע">
               <source src="assets/video/cabbage.mp4" type="video/mp4">
             </video>
             <button class="video-toggle pot-toggle" type="button" data-video-toggle aria-label="עצור סרטון">
@@ -333,7 +408,7 @@
           <p class="about-quote">אוכל טוב לא צריך להיות מתוחכם. הוא צריך להיות של בית.</p>
         </div>
 
-        <aside class="info-card reveal" aria-label="בקצרה">
+        <aside class="info-card reveal" aria-label="בקצרה" data-impeccable-ignore="hard-offset-shadow">
           <h3 class="info-title">בקצרה</h3>
           <dl class="info-list">
             <div>
@@ -365,19 +440,19 @@
         </div>
 
         <div class="faq reveal">
-          <details>
+          <details name="faq">
             <summary>מה מבשלים היום?</summary>
             <p>זה משתנה מיום ליום. המנות שכאן הן אלה שאיתי חוזרת אליהן הכי הרבה.</p>
           </details>
-          <details>
+          <details name="faq">
             <summary>התפריט קבוע?</summary>
             <p>לא. הוא משתנה לפי היום והחשק, ולכן הדף מציג טעימות ולא רשימה מודפסת.</p>
           </details>
-          <details>
+          <details name="faq">
             <summary>מאיפה המנות?</summary>
             <p>מהמטבח הביתי של איתי: סירים גדולים, אש נמוכה, ובישול איטי עד שהכול נכנס לרוטב.</p>
           </details>
-          <details>
+          <details name="faq">
             <summary>אפשר לראות איך זה נראה?</summary>
             <p>כן. בסעיף ״ככה זה נראה בלייב״ יש שני סרטונים: סיר שמבעבע על אש נמוכה וארוחה שלמה על השולחן.</p>
           </details>
@@ -392,7 +467,7 @@
         <div class="cta-actions">
           <a class="btn btn-cream btn-lg" href="#menu">לכל המנות</a>
         </div>
-        <p class="cta-addr">איתי מבשלת · אוכל ביתי</p>
+        <p class="cta-note">איתי מבשלת, אוכל ביתי</p>
       </div>
     </section>
   </main>
@@ -422,10 +497,15 @@
     </div>
     <div class="wrap foot-bottom">
       <span>© <span data-year>2026</span> איתי מבשלת, אוכל ביתי</span>
+      <a class="foot-top" href="#top">חזרה למעלה
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
       <span>מבושל בבית, באהבה.</span>
     </div>
+    <div class="foot-mark-wrap" aria-hidden="true">
+      <p class="foot-mark" data-impeccable-ignore="low-contrast">איתי מבשלת</p>
+    </div>
   </footer>
-
 
   <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
     <div class="lb-inner">
@@ -434,8 +514,19 @@
         <img src="assets/img/meatballs.jpg" alt="" id="lb-img" width="900" height="1600">
       </div>
       <div class="lb-text">
+        <p class="lb-count" data-lb-count></p>
         <h3 id="lb-title"></h3>
         <p id="lb-desc"></p>
+        <div class="lb-nav-row" data-lb-nav>
+          <button class="lb-nav-btn" type="button" data-lb-prev aria-label="המנה הקודמת">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            הקודם
+          </button>
+          <button class="lb-nav-btn" type="button" data-lb-next aria-label="המנה הבאה">
+            הבא
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </dialog>
@@ -443,15 +534,128 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "איתי מבשלת, אוכל ביתי",
-    "description": "אוכל ביתי של איתי מליס: קציצות, ממולאים, עוף ברוטב, פיצה ביתית ועוד.",
-    "url": "https://darblex.github.io/itai-homefood/",
-    "inLanguage": "he",
-    "image": "https://darblex.github.io/itai-homefood/assets/og.png"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://darblex.github.io/itai-homefood/#website",
+        "name": "איתי מבשלת, אוכל ביתי",
+        "description": "אוכל ביתי של איתי מליס: קציצות, ממולאים, עוף ברוטב, פיצה ביתית ועוד.",
+        "url": "https://darblex.github.io/itai-homefood/",
+        "inLanguage": "he",
+        "image": "https://darblex.github.io/itai-homefood/assets/og.png"
+      },
+      {
+        "@type": "ItemList",
+        "name": "מה יוצא מהסיר",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 10,
+        "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Thing",
+            "name": "קציצות ברוטב עגבניות",
+            "description": "קציצות רכות שמתבשלות ברוטב עגבניות עם חומוס ושום, עד שכל ביס נספג.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/meatballs.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Thing",
+            "name": "פיצה ביתית",
+            "description": "בצק דק, רוטב עגבניות וגבינה נמסה, עם עגבניות שרי ופטריות מהתנור.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/pizza.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Thing",
+            "name": "פטוצ'יני שמנת ופטריות",
+            "description": "פטוצ'יני רך ברוטב שמנת עשיר עם פטריות מוקפצות ועשבי תיבול, ישר מהמחבת.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/fettuccine.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Thing",
+            "name": "עוף ברוטב אדום",
+            "description": "חתיכות עוף שמתבשלות לאט ברוטב עגבניות ופלפלים, עד שהרוטב נדבק לבשר.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/rolls.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Thing",
+            "name": "חזה עוף בגריל",
+            "description": "חזה עוף מתובל בגריל, לצד אורז עשבי תיבול וברוקולי ירוק.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/chicken.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Thing",
+            "name": "פלפלים אדומים ברוטב",
+            "description": "פלפלים שלמים שמתבשלים ברוטב עגבניות עם עשבי תיבול, בסיר שמבעבע על הכיריים.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/pot_red.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "Thing",
+            "name": "פלפל אדום ממולא",
+            "description": "פלפל אדום שלם במילוי בשר, אורז ועשבי תיבול, לצד אורז ותוספות.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/stuffed_pepper.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "Thing",
+            "name": "לחמניות שומשום בבשר",
+            "description": "לחמניות ביתיות עם שומשום, ממולאות בבשר מתובל. מגש שלם ישר מהתנור.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/buns.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "Thing",
+            "name": "סטייק בקר",
+            "description": "פרוסות סטייק בקר עם תפוחי אדמה מבושלים וברוקולי. ארוחה פשוטה ומדויקת.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/steak.jpg"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "Thing",
+            "name": "כיסוני בצק ממולאים",
+            "description": "כיסונים ביתיים מאודים עם פלפל שחור גס, בגודל של ביס, עם טבילה ברוטב אם בא.",
+            "image": "https://darblex.github.io/itai-homefood/assets/img/dumplings_b.jpg"
+          }
+        }
+        ]
+      }
+    ]
   }
   </script>
 
-  <script src="app.js?v=1" defer></script>
+  <script src="app.js?v=2" defer></script>
 </body>
 </html>

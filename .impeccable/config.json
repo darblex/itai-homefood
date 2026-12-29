@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "*.html"
+        ],
+        "createdAt": "2026-12-29T22:15:29.773Z",
+        "reason": "Recipe-paper ground is the deliberate cookbook-paper material for this home-kitchen brand; grain and tomato field accents come from the kitchen itself."
+      }
+    ]
+  }
+}
