@@ -741,6 +741,32 @@ a {
   color: var(--ink-2);
 }
 
+.note-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  aspect-ratio: 4 / 5;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background: var(--paper-2);
+}
+
+.note-tile-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 1.7vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.note-tile-sign {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
 .cta-tile {
   display: flex;
   flex-direction: column;
